@@ -4,3 +4,7 @@
 - run_id: 46734156218
 - run_attempt: 1
 - created_at: 2026-12-01T20:10:10Z
+
+- intermediary_update_number: 1
+- intermediary_update_interval_seconds: 30
+- intermediary_update_at: 2026-12-01T20:10:44Z
