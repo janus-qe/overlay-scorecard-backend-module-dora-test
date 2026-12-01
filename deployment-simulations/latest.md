@@ -1,22 +1,6 @@
 # Test PR for deployment testing
 
-- kind: intermediary-1
+- kind: deployment
 - run_id: 46734156218
 - run_attempt: 1
-- created_at: 2026-12-01T20:15:03Z
-
-- intermediary_update_number: 1
-- intermediary_update_interval_seconds: 30
-- intermediary_update_at: 2026-12-01T20:15:37Z
-
-- intermediary_update_number: 2
-- intermediary_update_interval_seconds: 30
-- intermediary_update_at: 2026-12-01T20:16:09Z
-
-- intermediary_update_number: 3
-- intermediary_update_interval_seconds: 30
-- intermediary_update_at: 2026-12-01T20:16:41Z
-
-- intermediary_update_number: 4
-- intermediary_update_interval_seconds: 30
-- intermediary_update_at: 2026-12-01T20:17:13Z
+- created_at: 2026-12-01T20:17:23Z
