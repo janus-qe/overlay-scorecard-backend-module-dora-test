@@ -8,3 +8,7 @@
 - intermediary_update_number: 1
 - intermediary_update_interval_seconds: 30
 - intermediary_update_at: 2027-01-01T10:28:44Z
+
+- intermediary_update_number: 2
+- intermediary_update_interval_seconds: 30
+- intermediary_update_at: 2027-01-01T10:29:16Z
